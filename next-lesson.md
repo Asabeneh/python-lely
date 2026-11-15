@@ -1,4 +1,4 @@
 # Next Lesson
-- Builtin Functions
-- Data Types
+- Data Types - incomplete
 - Variables
+- Operators
