@@ -1,4 +1,5 @@
 # Next Lesson
-- Data Types - incomplete
-- Variables
-- Operators
+- Conditionals
+- List and loops
+
+

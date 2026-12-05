@@ -53,5 +53,22 @@ mixed_data_types = [9.81, 3.14, 100, True, 'Asab', [1, 2, 3], (1, 2, 3), {1, 2, 
 # Set - it doesn't have order or index but it is muttable
 print(set(), type(set()))
 print({1,2,3,3,3}, type({1,2,3}))
-# Tuple
+
+# Tuple: a type of data that cannot be changed or modified
+# It is indexed and order
+print(type(('Asab','Ethiopia', 'Finland'))) 
+print(('Asab','Ethiopia', 'Finland')[2])
+
+# Dictionary
+user = {
+    'name':'Asab',
+    'username':'Asab',
+    'password':'123123',
+    'created_at':'22 November 2026 10:23',
+    'gender':'Male',
+    'date_of_birth':'28 November 1926'
+}
+print(type(user))
+print(user['name'])
+print(user['password'])
 
